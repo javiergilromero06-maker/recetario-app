@@ -1,0 +1,12 @@
+<resources>
+    <style name="Tema.Recetario" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo_ventana</item>
+    </style>
+
+    <!-- Ventana transparente: la ficha de guardado se ve encima de la app de origen. -->
+    <style name="Tema.Recetario.Guardar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+</resources>

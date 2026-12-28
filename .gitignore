@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+# Firma: nunca se comparte ni se sube a un repositorio.
+keystore.properties
+*.jks
+*.keystore

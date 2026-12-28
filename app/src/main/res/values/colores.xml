@@ -1,0 +1,5 @@
+<resources>
+    <color name="lanzador_fondo">#FF3D6926</color>
+    <!-- Color de la ventana antes de que se dibuje la primera pantalla. Coincide con el tema. -->
+    <color name="fondo_ventana">#FFFAFAF3</color>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Solo para obtener la imagen de cada receta. Se puede desactivar en Ajustes. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- allowBackup="false": los datos no se suben a la copia de Google Drive. -->
+    <application
+        android:name=".RecetarioApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_lanzador"
+        android:label="@string/app_nombre"
+        android:supportsRtl="true"
+        android:theme="@style/Tema.Recetario">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Ficha de guardado. Aparece en el menú Compartir para cualquier texto o enlace. -->
+        <activity
+            android:name=".compartir.GuardarActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Tema.Recetario.Guardar"
+            android:windowSoftInputMode="stateVisible|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
