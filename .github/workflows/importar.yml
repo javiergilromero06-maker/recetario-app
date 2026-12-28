@@ -1,0 +1,24 @@
+# Descomprime el código en el repositorio. Se usa una sola vez y después se borra.
+name: Importar
+
+on:
+  push:
+    paths: [codigo.zip]
+
+permissions:
+  contents: write
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          unzip -qo codigo.zip
+          rm codigo.zip
+          chmod +x gradlew
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Código de Recetario 2.1"
+          git push
